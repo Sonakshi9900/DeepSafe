@@ -2,7 +2,7 @@
 
 **Enterprise-grade deepfake detection across image, video, and audio.**
 
-[![CI](https://github.com/siddharthksah/DeepSafe/actions/workflows/ci.yml/badge.svg)](https://github.com/siddharthksah/DeepSafe/actions)
+[![CI](https://github.com/Sonakshi9900/DeepSafe/actions/workflows/ci.yml/badge.svg)](https://github.com/Sonakshi9900/DeepSafe/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9](https://img.shields.io/badge/python-3.9-blue.svg)](https://www.python.org/downloads/)
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](https://www.docker.com/)
@@ -63,7 +63,7 @@ Every model container exposes two endpoints: `GET /health` and `POST /predict`. 
 ## Quick Start
 
 ```bash
-git clone https://github.com/siddharthksah/DeepSafe.git
+git clone https://github.com/Sonakshi9900/DeepSafe.git
 cd DeepSafe
 make start
 ```
@@ -308,6 +308,6 @@ DeepSafe integrates the following open-source research:
   title = {DeepSafe: Enterprise-Grade Deepfake Detection Platform},
   year = {2025},
   publisher = {GitHub},
-  url = {https://github.com/siddharthksah/DeepSafe}
+  url = {https://github.com/Sonakshi9900/DeepSafe}
 }
 ```
